@@ -1,0 +1,24 @@
+{
+  "name": "@watchnext/infra",
+  "version": "0.1.0",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "test": "jest",
+    "cdk": "cdk",
+    "synth": "cdk synth",
+    "deploy:dev": "cdk deploy -c stage=dev",
+    "deploy:staging": "cdk deploy -c stage=staging",
+    "deploy:prod": "cdk deploy -c stage=prod"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.120.0",
+    "constructs": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "aws-cdk": "^2.120.0",
+    "esbuild": "^0.19.0",
+    "typescript": "^5.0.0"
+  }
+}

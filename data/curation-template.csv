@@ -1,0 +1,3 @@
+id,title,year,type,language,genres,tags,posterURL,shortDescription,netflix,prime,hotstar,jio,aha,zee5,sonyliv,sunnxt,imdbId,tmdbId
+mov_001,RRR,2022,movie,telugu,"Action,Drama,Historical","Mass Action,Emotional Family,Period Drama",https://image.tmdb.org/t/p/w500/wE0I6efAW4cDDmZQWtwZMOW44EJ.jpg,A fearless revolutionary and an officer in the British force decide to join forces.,true,false,false,false,false,false,false,false,tt8178634,951491
+mov_002,KGF Chapter 2,2022,movie,kannada,"Action,Crime,Drama","Mass Action,Dark Thriller,Crime Investigation",https://image.tmdb.org/t/p/w500/yFWd2RBBdALgjDFkzqLrpsR8Nqo.jpg,Rocky's name strikes fear in the blood-soaked Kolar Gold Fields.,false,true,false,false,false,false,false,false,,

@@ -1,0 +1,214 @@
+[
+  {
+    "id": "mov_001",
+    "title": "RRR",
+    "year": 2022,
+    "type": "movie",
+    "language": "telugu",
+    "genres": ["Action", "Drama", "Historical"],
+    "tags": ["Mass Action", "Emotional Family", "Period Drama"],
+    "posterURL": "https://image.tmdb.org/t/p/w500/wE0I6efAW4cDDmZQWtwZMOW44EJ.jpg",
+    "shortDescription": "A fearless revolutionary and an officer in the British force, who once shared a deep bond, decide to join forces and chart out an inspirational path.",
+    "ottFlags": {
+      "netflix": true,
+      "prime": false,
+      "hotstar": false,
+      "jio": false,
+      "aha": false,
+      "zee5": false,
+      "sonyliv": false,
+      "sunnxt": false
+    },
+    "imdbId": "tt8178634",
+    "tmdbId": "951491"
+  },
+  {
+    "id": "mov_002",
+    "title": "KGF Chapter 2",
+    "year": 2022,
+    "type": "movie",
+    "language": "kannada",
+    "genres": ["Action", "Crime", "Drama"],
+    "tags": ["Mass Action", "Dark Thriller", "Crime Investigation"],
+    "posterURL": "https://image.tmdb.org/t/p/w500/yFWd2RBBdALgjDFkzqLrpsR8Nqo.jpg",
+    "shortDescription": "Rocky's name strikes fear in the blood-soaked Kolar Gold Fields. His allies look up to him. The government sees him as a threat. His enemies are clamouring for revenge.",
+    "ottFlags": {
+      "netflix": false,
+      "prime": true,
+      "hotstar": false,
+      "jio": false,
+      "aha": false,
+      "zee5": false,
+      "sonyliv": false,
+      "sunnxt": false
+    }
+  },
+  {
+    "id": "mov_003",
+    "title": "Vikram",
+    "year": 2022,
+    "type": "movie",
+    "language": "tamil",
+    "genres": ["Action", "Thriller"],
+    "tags": ["Mass Action", "Crime Investigation", "Dark Thriller"],
+    "posterURL": "https://image.tmdb.org/t/p/w500/2yFMivs1NHl8W0Y4aWHBbJXJJtZ.jpg",
+    "shortDescription": "Amar is assigned to investigate a case of serial killings. When Amar investigates the case, he realizes it is not what it seems to be.",
+    "ottFlags": {
+      "netflix": false,
+      "prime": false,
+      "hotstar": true,
+      "jio": false,
+      "aha": false,
+      "zee5": false,
+      "sonyliv": false,
+      "sunnxt": false
+    }
+  },
+  {
+    "id": "mov_004",
+    "title": "Pushpa: The Rise",
+    "year": 2021,
+    "type": "movie",
+    "language": "telugu",
+    "genres": ["Action", "Crime", "Drama"],
+    "tags": ["Mass Action", "Crime Investigation", "Slice-of-Life"],
+    "posterURL": "https://image.tmdb.org/t/p/w500/5TlHn0MqjHxfcGlp7M5cJkqJHjL.jpg",
+    "shortDescription": "A labourer rises through the ranks of a red sandalwood smuggling syndicate, making some powerful enemies in the process.",
+    "ottFlags": {
+      "netflix": false,
+      "prime": true,
+      "hotstar": false,
+      "jio": false,
+      "aha": false,
+      "zee5": false,
+      "sonyliv": false,
+      "sunnxt": false
+    }
+  },
+  {
+    "id": "mov_005",
+    "title": "Jai Bhim",
+    "year": 2021,
+    "type": "movie",
+    "language": "tamil",
+    "genres": ["Drama", "Crime"],
+    "tags": ["Legal Drama", "Emotional Family", "Slice-of-Life"],
+    "posterURL": "https://image.tmdb.org/t/p/w500/fOUVIP0iNKyXcTcJPYRl8XEqJXs.jpg",
+    "shortDescription": "A tribal woman and a righteous lawyer battle in court to unravel the mystery around the disappearance of her husband.",
+    "ottFlags": {
+      "netflix": false,
+      "prime": true,
+      "hotstar": false,
+      "jio": false,
+      "aha": false,
+      "zee5": false,
+      "sonyliv": false,
+      "sunnxt": false
+    }
+  },
+  {
+    "id": "mov_006",
+    "title": "Kantara",
+    "year": 2022,
+    "type": "movie",
+    "language": "kannada",
+    "genres": ["Action", "Drama", "Thriller"],
+    "tags": ["Mass Action", "Emotional Family", "Dark Thriller"],
+    "posterURL": "https://image.tmdb.org/t/p/w500/8FNzDjJXAMH0oJ8WGfplPtLCufz.jpg",
+    "shortDescription": "A fiery Kambala champion battles a ruthless landlord in a coastal village, uncovering dark secrets tied to ancient traditions.",
+    "ottFlags": {
+      "netflix": false,
+      "prime": true,
+      "hotstar": false,
+      "jio": false,
+      "aha": false,
+      "zee5": false,
+      "sonyliv": false,
+      "sunnxt": false
+    }
+  },
+  {
+    "id": "mov_007",
+    "title": "Soorarai Pottru",
+    "year": 2020,
+    "type": "movie",
+    "language": "tamil",
+    "genres": ["Drama"],
+    "tags": ["Feel-Good", "Emotional Family", "Slice-of-Life"],
+    "posterURL": "https://image.tmdb.org/t/p/w500/3QfqmMbU0iYzFtqwuHh5PNmKMvF.jpg",
+    "shortDescription": "Nedumaaran Rajangam sets out to make the common man fly and in the process takes on the world's most capital intensive industry.",
+    "ottFlags": {
+      "netflix": false,
+      "prime": true,
+      "hotstar": false,
+      "jio": false,
+      "aha": false,
+      "zee5": false,
+      "sonyliv": false,
+      "sunnxt": false
+    }
+  },
+  {
+    "id": "mov_008",
+    "title": "Drishyam 2",
+    "year": 2021,
+    "type": "movie",
+    "language": "malayalam",
+    "genres": ["Crime", "Drama", "Thriller"],
+    "tags": ["Dark Thriller", "Crime Investigation", "Emotional Family"],
+    "posterURL": "https://image.tmdb.org/t/p/w500/7hCjXRpP5N5SJLjLXqJJMqo8Kkr.jpg",
+    "shortDescription": "A gripping tale of an investigation and a family which is threatened by it. Will Georgekutty be able to protect his family this time?",
+    "ottFlags": {
+      "netflix": false,
+      "prime": true,
+      "hotstar": false,
+      "jio": false,
+      "aha": false,
+      "zee5": false,
+      "sonyliv": false,
+      "sunnxt": false
+    }
+  },
+  {
+    "id": "mov_009",
+    "title": "Jawan",
+    "year": 2023,
+    "type": "movie",
+    "language": "hindi",
+    "genres": ["Action", "Thriller"],
+    "tags": ["Mass Action", "Crime Investigation", "Feel-Good"],
+    "posterURL": "https://image.tmdb.org/t/p/w500/2ygJW4RqXy0Yw0Yz0VqJy4S4TKH.jpg",
+    "shortDescription": "A high-octane action thriller which outlines the emotional journey of a man who is set to rectify the wrongs in the society.",
+    "ottFlags": {
+      "netflix": true,
+      "prime": false,
+      "hotstar": false,
+      "jio": false,
+      "aha": false,
+      "zee5": false,
+      "sonyliv": false,
+      "sunnxt": false
+    }
+  },
+  {
+    "id": "mov_010",
+    "title": "Ponniyin Selvan: Part 1",
+    "year": 2022,
+    "type": "movie",
+    "language": "tamil",
+    "genres": ["Action", "Adventure", "Drama"],
+    "tags": ["Mass Action", "Emotional Family", "Period Drama"],
+    "posterURL": "https://image.tmdb.org/t/p/w500/5JCjnhP446kV2e0CZEi1Hq2lfqM.jpg",
+    "shortDescription": "Vandiyathevan crosses the Chola land to deliver a message from the Crown Prince Aditha Karikalan.",
+    "ottFlags": {
+      "netflix": false,
+      "prime": true,
+      "hotstar": false,
+      "jio": false,
+      "aha": false,
+      "zee5": false,
+      "sonyliv": false,
+      "sunnxt": false
+    }
+  }
+]
